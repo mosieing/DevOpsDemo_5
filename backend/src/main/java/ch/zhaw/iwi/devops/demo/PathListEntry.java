@@ -134,8 +134,8 @@ public class PathListEntry<KEYTYPE> {
 			this.name = name;
 		}
 
-		private KEYTYPE key;
-		private String name;
+		private final KEYTYPE key;
+		private final String name;
 
 		public KEYTYPE getKey() {
 			return key;
